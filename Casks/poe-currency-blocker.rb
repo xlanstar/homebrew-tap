@@ -1,17 +1,17 @@
 cask "poe-currency-blocker" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "0.1.0"
-  sha256 arm:   "2473ef97f64bf5017bdf7fb4b19458d500030503f8cdb440567eac21f7ef4ac7",
-         intel: "edb188abdd99467a74fc1f44aaedf26ac0000d39225d27702e24e9658ea29b86"
+  version "0.1.1"
+  sha256 arm:   "3c3d6d99cd7eaff2e43c498b0819b0220d44c60d16acf4b852ffdcf130f8e355",
+         intel: "6944de1aed3ddd888e67cf345c3b626c8e44db89505ed6e7c6ea3e7634327c64"
 
-  url "https://github.com/xlanstar/poe-currency-blocker/releases/download/v#{version}/poe-currency-blocker-#{arch}-apple-darwin.dmg"
-  name "PoE Currency Blocker"
+  url "https://github.com/xlanstar/poe-currency-blocker/releases/download/v#{version}/poe-currency-blocker-macos-#{arch}.dmg"
+  name "POE Currency Blocker"
   desc "Path of Exile crafting click guard"
   homepage "https://github.com/xlanstar/poe-currency-blocker"
 
   depends_on :macos
 
-  app "PoE Currency Blocker.app"
-  binary "#{appdir}/PoE Currency Blocker.app/Contents/MacOS/pcb"
+  app "POE Currency Blocker.app"
+  binary "#{appdir}/POE Currency Blocker.app/Contents/MacOS/pcb"
 end
