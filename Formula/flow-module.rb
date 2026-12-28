@@ -3,8 +3,8 @@
 class FlowModule < Formula
   desc "Create, build, and check modules for the Flow video player"
   homepage "https://github.com/xlanstar/flow"
-  url "https://github.com/xlanstar/flow/releases/download/v0.1.0/flow-module-0.1.0.zip"
-  sha256 "260ddb4524dedfff12bcab000a0af206e697a76d63d682697d73dc4f141b4e6b"
+  url "https://github.com/xlanstar/flow/releases/download/v0.2.0/flow-module-0.2.0.zip"
+  sha256 "f71832311aaca6c8e5b3186726513c7d541a3e4ffc42e9569beeceea2b4f7166"
   license "Apache-2.0"
 
   livecheck do
@@ -16,10 +16,12 @@ class FlowModule < Formula
   depends_on macos: :tahoe
 
   def install
-    bin.install "flow-module"
+    # flow-module test runs flow-module-conformance from next to flow-module.
+    bin.install "flow-module", "flow-module-conformance"
   end
 
   test do
     assert_match "Usage: flow-module", shell_output("#{bin}/flow-module --help")
+    assert_match "Usage: flow-module-conformance", shell_output("#{bin}/flow-module-conformance --help")
   end
 end
