@@ -3,8 +3,8 @@
 class FlowModule < Formula
   desc "Create, build, and check modules for the Flow video player"
   homepage "https://github.com/xlanstar/flow"
-  url "https://github.com/xlanstar/flow/releases/download/v0.2.0/flow-module-0.2.0.zip"
-  sha256 "f71832311aaca6c8e5b3186726513c7d541a3e4ffc42e9569beeceea2b4f7166"
+  url "https://github.com/xlanstar/flow/releases/download/v0.3.0/flow-module-0.3.0.zip"
+  sha256 "c572b9bd85b091ebc68416428dc7443c7ac48c8bf4c20cc8d8911d0401b79941"
   license "Apache-2.0"
 
   livecheck do
